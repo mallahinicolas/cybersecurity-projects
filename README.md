@@ -2,15 +2,19 @@
 
 ## Nicolas Mallahi
 
-Three career simulations completed through the QuickStart Cybersecurity Bootcamp offered in partnership with the University of California, Santa Barbara. The presentations document network deployment, vulnerability assessment, and a Windows capture-the-flag exercise in authorized training environments.
+Three recorded career simulations completed through the QuickStart Cybersecurity Bootcamp offered in partnership with the University of California, Santa Barbara. The presentations document network deployment, vulnerability assessment, and a Windows capture-the-flag exercise in authorized training environments.
 
-## Presentations
+## Watch the presentations
 
-| Project | Focus | Slides |
+Download a PowerPoint file, open it in PowerPoint, and start **Slide Show → From Beginning**. Keep narration enabled to hear the recorded presentation. The files include the original narration, camera recordings, screen demonstrations, and slide timing.
+
+| Project | Recorded PowerPoint | Slide preview |
 | --- | --- | --- |
-| [Enterprise Network Deployment](01-Enterprise-Network-Deployment.pdf) | VirtualBox, Linux, DNS, Nmap, Wireshark, and network troubleshooting | 12 |
-| [Server Vulnerability Assessment](02-Server-Vulnerability-Assessment.pdf) | Service discovery, CVSS prioritization, lab security testing, and remediation recommendations | 13 |
-| [Windows Capture the Flag](03-Windows-Capture-the-Flag.pdf) | Windows and SMB security, access validation, and technical documentation | 14 |
+| Enterprise Network Deployment | [Download PowerPoint](https://github.com/mallahinicolas/cybersecurity-projects/releases/download/presentations-v1/01-Enterprise-Network-Deployment.pptx) | [View PDF](01-Enterprise-Network-Deployment.pdf) |
+| Server Vulnerability Assessment | [Download PowerPoint](https://github.com/mallahinicolas/cybersecurity-projects/releases/download/presentations-v1/02-Server-Vulnerability-Assessment.pptx) | [View PDF](02-Server-Vulnerability-Assessment.pdf) |
+| Windows Capture the Flag | [Download PowerPoint](https://github.com/mallahinicolas/cybersecurity-projects/releases/download/presentations-v1/03-Windows-Capture-the-Flag.pptx) | [View PDF](03-Windows-Capture-the-Flag.pdf) |
+
+The PowerPoint files are approximately 80–107 MB each. The PDF previews show static slides. The [presentation download page](https://github.com/mallahinicolas/cybersecurity-projects/releases/tag/presentations-v1) also lists all three recorded files.
 
 ### Enterprise Network Deployment
 
@@ -24,6 +28,4 @@ Assessed two lab servers, ranked findings using CVSS, and documented the impact 
 
 Worked in a two-machine Windows and Kali Linux lab, documented a vulnerable file-sharing service, verified elevated access, and recovered the challenge flag.
 
-## Viewing the presentations
-
-Open a project title above to view its PDF. The PDFs preserve the complete slide decks and include static screenshots from recorded demonstrations. Embedded audio and video are not included. Visible password values have been removed from the shared copies.
+Visible password values have been removed from the shared slide screenshots. The recorded presentations retain their original audio and video.
